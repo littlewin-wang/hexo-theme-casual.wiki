@@ -1,17 +1,24 @@
 # Hexo theme - casual support config and self definition
 
-## Directory
-- [Config](#Config)
-  + [Add tags page](#Add_tags_page)
-  + [Add about page](#Add_about_page)
-  + [Modify avatar and favicon](#Modify_avatar_and_favicon)
-  + [Add about me](#Add_about_me)
-  + [Add social links](#Add_social_links)
-  + [Modify post preview lines in home page](#Modify_post_preview_lines_in_home_page)
-  + [Add comments](#Add_comments)
-  + [Add swift_search](#Add_swift_search)
-  + [Etc](#Etc)
+- [Config](#config)
+  + [Add tags page](#add_tags_page)
+  + [Add about page](#add_about_page)
+  + [Modify avatar and favicon](#modify_avatar_and_favicon)
+  + [Add about me](#add_about_me)
+  + [Add social links](#add_social_links)
+  + [Modify post preview lines in home page](#modify_post_preview_lines_in_home_page)
+  + [Add comments](#add_comments)
+  + [Add swiftype search](#add_swiftype_search)
+  + [Etc](#etc)
+- [Personal definition](#personal_definition)
+  + [Install the dependencies](#install_the_dependencies)
+  + [Modify the structure](#modify_the_structure)
+  + [Modify the style](#modify_the_style)
+  + [Run build](#run_build)
+  + [Hexo gernerate](#hexo_gernerate)
 
+
+***
 
 ## Config
 ### Add_tags_page
@@ -77,7 +84,7 @@ disqus:
 duoshuo: littlewin
 ```
 
-### Add swift_search
+### Add_swiftype_search
 Set `true` in `swift_search` item in _config.yml
 ```
 # Search
@@ -100,3 +107,32 @@ More info pls refer to [search-engine-for-hexo-with-swiftype](http://www.jerryfu
 ### Etc
 #### Modify the site set up time
 Add `startyear` items in theme config
+
+
+***
+
+## Personal_definition
+### Install_the_dependencies
+In the theme dir, install the dependencies
+```
+$ npm install
+```
+
+### Modify_the_structure
+Change jade files in `casual/layout`
+
+### Modify_the_style
+Change scss files in `casual/source/scss`
+
+### Run_build
+In the theme dir, run `npm run sass`
+
+### Hexo_gernerate
+Then remove the `node_modules` under the the theme dir.
+In the blog dir, run:
+```
+$ hexo g
+$ ...
+$ hexo s
+```
+Enjoy
