@@ -1,14 +1,13 @@
 # Hexo theme - casual support config and self definition
 
 - [Config](#config)
-  + [Add tags page](#add_tags_page)
   + [Add about page](#add_about_page)
-  + [Modify avatar and favicon](#modify_avatar_and_favicon)
+  + [Modify favicon](#modify_favicon)
   + [Add about me](#add_about_me)
   + [Add social links](#add_social_links)
   + [Modify post preview lines in home page](#modify_post_preview_lines_in_home_page)
   + [Add comments](#add_comments)
-  + [Add swiftype search](#add_swiftype_search)
+  + [Add local search](#add_local_search)
   + [Etc](#etc)
 - [Personal definition](#personal_definition)
   + [Install the dependencies](#install_the_dependencies)
@@ -21,19 +20,6 @@
 ***
 
 ## Config
-### Add_tags_page
-- In blog root dir
-```
-$ hexo new page tags
-```
-
-- Modify source/tags/index.md
-```
----
-title: tags
-layout: "tags"
----
-```
 
 ### Add_about_page
 - In blog root dir
@@ -50,10 +36,9 @@ layout: "about"
 //Add personal info you'd like to add
 ```
 
-### Modify_avatar_and_favicon
+### Modify_favicon
 Add files to themes/casual/source/ and modify _config.yml
 ```
-avatar: /avatar.png
 favicon: /favicon.png
 ```
 
@@ -84,25 +69,14 @@ disqus:
 duoshuo: littlewin
 ```
 
-### Add_swiftype_search
-Set `true` in `swift_search` item in _config.yml
+### Add_local_search
+In blog root _config.yml
 ```
 # Search
-swift_search: true
+search:
+  path: search.xml
+  field: all
 ```
-then change the code in themes/casual/layout/partial/script.jade
-```
-//- swiftype search
-- var ss = theme.swift_search
-if ss
-  script
-    | (function(w,d,t,u,n,s,e){w['SwiftypeObject']=n;w[n]=w[n]||function(){(w[n].q=w[n].q||[]).push(arguments);};s=d.createElement(t);e=d.getElementsByTagName(t)[0];s.async=1;s.src=u;e.parentNode.insertBefore(s,e);})(window,document,'script','//s.swiftypecdn.com/install/v2/st.js','_st');
-
-    | _st('install','TvAnFS4AVxjiJUvrZJRB','2.0.0');
-
-```
-More info pls refer to [search-engine-for-hexo-with-swiftype](http://www.jerryfu.net/post/search-engine-for-hexo-with-swiftype.html)
-
 
 ### Etc
 #### Modify the site set up time
