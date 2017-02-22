@@ -3,7 +3,6 @@
 - [Config](#config)
   + [Add about page](#add_about_page)
   + [Modify favicon](#modify_favicon)
-  + [Add about me](#add_about_me)
   + [Add social links](#add_social_links)
   + [Modify post preview lines in home page](#modify_post_preview_lines_in_home_page)
   + [Add comments](#add_comments)
@@ -40,12 +39,6 @@ layout: "about"
 Add files to themes/casual/source/ and modify _config.yml
 ```
 favicon: /favicon.png
-```
-
-### Add_about_me
-Just modify _config.yml
-```
-aboutme: 朝着前端打怪升级中 | 目前从事闪存产品的固件和测试工具开发工作 | 多特蒙德死忠
 ```
 
 ### Add_social_links
