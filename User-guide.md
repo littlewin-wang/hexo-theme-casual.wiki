@@ -54,12 +54,11 @@ social:
 In the post add `<!-- more -->` tag, the contents of the above will be on the home page preview.
 
 ### Add_comments
-Modify disqus(or duoshuo) items, value is your disqus(or duoshuo) id.
+Modify uyan item, value is your uyan id.
 ```
 # Comment
-# e.g disqus: seansun
-disqus:
-duoshuo: littlewin
+# e.g uyan: 2128137
+uyan: 2128137
 ```
 
 ### Add_local_search
